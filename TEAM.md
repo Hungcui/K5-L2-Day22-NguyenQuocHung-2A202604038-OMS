@@ -5,7 +5,7 @@
 - Tên nhóm: Nhom_NguyenQuocHung (cập nhật đúng mã nhóm nếu Coach phát tên riêng)
 - Level và ca: L2 · Ca chiều (class-b)
 - Mã gói đề: class-b-student
-- URL fork: https://github.com/Hungcui/K5-L23-Day22-NguyenQuocHung-2A202604038-OMS
+- URL fork: https://github.com/Hungcui/K5-L2-Day22-NguyenQuocHung-2A202604038-OMS
 
 ## Thành viên
 
