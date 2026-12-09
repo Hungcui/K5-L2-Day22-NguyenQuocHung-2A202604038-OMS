@@ -1,7 +1,7 @@
 # Báo cáo cá nhân Day 22 OMS
 
-- **Họ tên:** Nguyễn Hoàng Nhân
-- **MSSV:** 2A202603246
+- **Họ tên:** Đàm Trần Minh Quang
+- **MSSV:** 2A202603336
 - **Nhóm/ca:** Nhom_NguyenQuocHung, L2 · ca chiều (class-b)
 
 ## Phần việc phụ trách
